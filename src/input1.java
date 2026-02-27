@@ -1,0 +1,12 @@
+import java.io.*;
+
+class input1 {
+    public static void main(String[] args) throws IOException {
+        String str; 
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        
+        System.out.print("Masukkan Nama Anda : ");
+        str = br.readLine();
+        System.out.println("Hello " + str + ", selamat belajar Java!");
+    }
+}
